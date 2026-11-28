@@ -7,6 +7,8 @@ start again with permanent perks.
 
 Play: https://chrisli328.github.io/shatter-belt/
 
+Gameplay video: https://chrisli328.github.io/shatter-belt/video/shatter-belt.mp4
+
 Built for phones (portrait). Works with mouse or touch. Progress is saved in the browser and keeps earning while you are away.
 
 Credits: see NOTICE.md.
